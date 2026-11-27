@@ -2,7 +2,7 @@
 
 ### Aspiring Data Analyst & Data Scientist | Student
 
-Passionate about turning data into insights and solving real-world problems through data-driven approaches. Currently building projects and preparing for opportunities in Data Analytics and Data Science.
+Passionate about turning data into insights and solving real-world problems through data-driven approaches. Currently seeking full-time opportunities in **Data Analysis** and **Data Science**.
 
 ---
 
@@ -22,17 +22,22 @@ Passionate about turning data into insights and solving real-world problems thro
 
 ---
 
-### 🎯 Currently Focusing On
-- Building end-to-end data analysis projects
-- Strengthening skills in Tableau & Power BI
-- Preparing for Data Analyst / Data Scientist roles
+### 🚀 Featured Project
+
+**Flaky Test Detection Analytics Dashboard**  
+An analytics dashboard that detects and visualizes flaky tests to improve software testing reliability and reduce CI/CD failures.
+
+---
+
+### 🎯 Currently Looking For
+- Data Analyst roles
+- Data Scientist roles
+- Internships / Entry-level positions in Data field
 
 ---
 
 ### 📫 Let's Connect
-💼 Open to opportunities in **Data Analysis** and **Data Science**
-
-Feel free to reach out!
+I'm actively looking for opportunities. Feel free to reach out!
 
 ---
 
